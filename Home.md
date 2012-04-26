@@ -16,3 +16,4 @@ Moppy-powered Things:
 
 Floppy Trepak - http://www.youtube.com/watch?v=5Sc-nFw5vFw
 Floppy Smile Song - http://www.youtube.com/watch?v=pOA9PGYeP3E
+Yoshi's Island 2 Athletic Theme - http://www.youtube.com/watch?v=2dYMcWn1ndI
