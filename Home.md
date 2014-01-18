@@ -14,7 +14,7 @@ If anyone uses Moppy to create music (or anything else for that matter), come ba
 
 Moppy-powered Things:
 
-Floppy Trepak - http://www.youtube.com/watch?v=5Sc-nFw5vFw
-Floppy Smile Song - http://www.youtube.com/watch?v=pOA9PGYeP3E
-Yoshi's Island 2 Athletic Theme - http://www.youtube.com/watch?v=2dYMcWn1ndI
-Flotrix - http://www.youtube.com/watch?v=UYLNMjqgZ98
+* Floppy Trepak - http://www.youtube.com/watch?v=5Sc-nFw5vFw
+* Floppy Smile Song - http://www.youtube.com/watch?v=pOA9PGYeP3E
+* Yoshi's Island 2 Athletic Theme - http://www.youtube.com/watch?v=2dYMcWn1ndI
+* Flotrix - http://www.youtube.com/watch?v=UYLNMjqgZ98
