@@ -5,6 +5,7 @@
 Thanks for checking out Moppy!  I've just created this project in response to the recent popularity of some of my YouTube videos using this software.  I will perhaps add more to the Wiki as more becomes available.
 
 ### [Troubleshooting Guide](wiki/Troubleshooting)
+#### http://www.youtube.com/watch?v=w6tuMn5sPyM
 
 Check this out for some tips and solutions to the most common issues.
 
