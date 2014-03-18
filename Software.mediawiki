@@ -1,6 +1,6 @@
 This page is for those looking at editing MIDI files.
 
-Here is a table [https://en.wikipedia.org/wiki/List_of_MIDI_editors_and_sequencers imported from Wikipedia]  detailing many MIDI editors and sequencers.
+Here is a table [//en.wikipedia.org/wiki/List_of_MIDI_editors_and_sequencers imported from Wikipedia]  detailing many MIDI editors and sequencers.
 {| class="wikitable sortable"
 |-
 ! Software !! Platform !! License !! Developer !!class="unsortable"| Notes
