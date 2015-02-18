@@ -8,6 +8,10 @@ Thanks for checking out Moppy!  This wiki is meant to be a helpful repository of
 
 **If things aren't going well** though, you can check out the [Troubleshooting Guide](wiki/Troubleshooting) for some possible pointers.
  
+**If you still have some questions**, you can check out the [FAQ](wiki/FAQ) to see if they've been answered already.
+
+**Once your drives are playing music**, you'll want to check out some different [MIDI Editing Software](wiki/MIDI-Software) options so that you can adapt new songs for use on your drives.
+
 **Once your drives are playing music**, you'll want to check out some different [MIDI Editing Software](wiki/MIDI-Software) options so that you can adapt new songs for use on your drives.
 
 **Finally**, once you've mastered your musical floppy drives, make a video and edit this page to share it below:
