@@ -2,20 +2,21 @@
 
 ### The M(usical Fl)oppy Controller
 
-Thanks for checking out Moppy!  I've just created this project in response to the recent popularity of some of my YouTube videos using this software.  I will perhaps add more to the Wiki as more becomes available.
+Thanks for checking out Moppy!  This wiki is meant to be a helpful repository of information to assist you with getting the most out of your new musical floppy drives.
 
-### [Troubleshooting Guide](wiki/Troubleshooting)
-#### http://www.youtube.com/watch?v=w6tuMn5sPyM
+**First** and foremost, there are an abundance of [Tutorials](wiki/Tutorials) available to help you get things set up and started.
 
-Check this out for some tips and solutions to the most common issues.
+**If things aren't going well** though, you can check out the [Troubleshooting Guide](wiki/Troubleshooting) for some possible pointers.
+ 
+**Once your drives are playing music**, you'll want to check out some different [MIDI Editing Software](wiki/MIDI-Software) options so that you can adapt new songs for use on your drives.
+
+**Finally**, once you've mastered your musical floppy drives, make a video and edit this page to share it below:
 
 ***
 
-If anyone uses Moppy to create music (or anything else for that matter), come back here and leave a link to your creation!
-
 Moppy-powered Things:
 
-* Floppy Trepak - http://www.youtube.com/watch?v=5Sc-nFw5vFw
-* Floppy Smile Song - http://www.youtube.com/watch?v=pOA9PGYeP3E
-* Yoshi's Island 2 Athletic Theme - http://www.youtube.com/watch?v=2dYMcWn1ndI
-* Flotrix - http://www.youtube.com/watch?v=UYLNMjqgZ98
+* [Floppy Trepak](http://www.youtube.com/watch?v=5Sc-nFw5vFw)
+* [Floppy Smile Song](http://www.youtube.com/watch?v=pOA9PGYeP3E)
+* [Yoshi's Island 2 Athletic Theme](http://www.youtube.com/watch?v=2dYMcWn1ndI)
+* [Flotrix](http://www.youtube.com/watch?v=UYLNMjqgZ98)
