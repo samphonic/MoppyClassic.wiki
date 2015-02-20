@@ -30,5 +30,5 @@ The Moppy setup has a lot of moving parts, so if something's going wrong it's he
 The twist is there to specify whether the drive is drive A or drive B.  You can ignore this and connect as follows:
 * [MOTOR ENABLE] Pin 24, Grounds to Pin 23.
 * [DIRECTION] Pin 18, Grounds to Pin 17.
-* [STEP] Pin 12, Grounds to Pin 11.
+* [STEP] Pin 20, Grounds to Pin 19.
 Use [http://pinouts.ru/Storage/InternalDisk_pinout.shtml](http://pinouts.ru/Storage/InternalDisk_pinout.shtml) to work out which pins are which.
