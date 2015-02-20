@@ -5,6 +5,13 @@ The analog pins on the Arduino Uno can be used as digital pins numbered 14-19.  
 The sort answer is: maybe.  The actual interface with the floppy drives needs sub-millisecond timing to get all the pitches correct, so you'll need hardware capable of that connected to the drives.  As far as the Java application goes though, that should run fairly well on most Java-capable platforms.  Several people have already begun work on various ports, such as:  
 *Insert list of ports as they are found*
 
+###Can I use Moppy to control a harddrive(/scanner/printer/&c.)?  
+Floppy drives work by using a stepper motor to move a read head between different tracks of the floppy disk.  This action is easily controlled by the STEP and DIRECTION pins in the floppy drive's interface, which makes it easy to integrate with an Arduino.  Scanners and printers also use stepper motors, but control of these motors is handled by more integrated circuitry within the device, so it's a little more difficult to interface with the Arduino.  (That said, if you DO manage to find a way to interface the Arduino to the stepper motors, then Moppy would allow you to play music with them).
+
+Harddrives work by using a magnetic coil to control the position of their read arm.  Unlike the on-off pulsing used to move a floppy drive's head to different tracks, this is an analog process with different levels of power used to move the head to different positions on the drive platters.  Similar to printers or scanners, there's no exposed interface to control this action.  With a little hacking you might be able to interface the Arduino with the arm coil, but the Moppy code may not generate the results you're looking for.
+
+However, harddrives' magnetic-coil-in-a-magnetic-field construction is pretty much exactly how speakers work.  Many people have had success hooking an audio signal directly to that coil and generating music that way.
+
 ###How do I control the volume on these things?
 There's no way to directly control the volume of the floppy drives, but there are some techniques you can use to fake it:
 * Putting a floppy disk in the drive makes it a tiny bit softer.
