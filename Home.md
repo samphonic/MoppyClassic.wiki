@@ -22,3 +22,4 @@ Moppy-powered Things:
 * [Floppy Smile Song](http://www.youtube.com/watch?v=pOA9PGYeP3E)
 * [Yoshi's Island 2 Athletic Theme](http://www.youtube.com/watch?v=2dYMcWn1ndI)
 * [Flotrix](http://www.youtube.com/watch?v=UYLNMjqgZ98)
+* [The Floppestra: Halo](http://www.youtube.com/watch?v=DTwHPnroZEE)
